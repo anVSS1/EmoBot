@@ -10,6 +10,7 @@ authors:
     family-names: Kannoun
 repository-code: "https://github.com/anVSS1/EmoBot"
 url: "https://github.com/anVSS1/EmoBot"
+doi: "10.5281/zenodo.25467133"
 abstract: "Emotion-aware multilingual chatbot combining an XLM-RoBERTa classifier fine-tuned on GoEmotions (28 labels) with Gemini response generation and speech synthesis."
 keywords:
   - emotion-classification

@@ -172,3 +172,7 @@ admiration · amusement · anger · annoyance · approval · caring · confusion
 ## License
 
 MIT
+
+## Citation
+
+If you use EmoBot in your work, please cite it using the DOI [10.5281/zenodo.25467133](https://doi.org/10.5281/zenodo.25467133) or the metadata in [CITATION.cff](CITATION.cff). [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25467133.svg)](https://doi.org/10.5281/zenodo.25467133)
