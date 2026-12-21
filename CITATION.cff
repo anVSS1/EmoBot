@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: EmoBot
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: Anass
+    family-names: Ouzaouit
+    orcid: "https://orcid.org/0009-0003-6187-3120"
+  - given-names: Mohamed
+    family-names: Kannoun
+repository-code: "https://github.com/anVSS1/EmoBot"
+url: "https://github.com/anVSS1/EmoBot"
+abstract: "Emotion-aware multilingual chatbot combining an XLM-RoBERTa classifier fine-tuned on GoEmotions (28 labels) with Gemini response generation and speech synthesis."
+keywords:
+  - emotion-classification
+  - xlm-roberta
+  - go-emotions
+  - chatbot
+  - nlp
+license: MIT
+version: 2.0.0
+date-released: "2026-12-20"
